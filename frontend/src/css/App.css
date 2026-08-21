@@ -1,0 +1,26 @@
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+body {
+  margin: 0;
+  background-color: #0a0a0a;
+  background-image: radial-gradient(circle at 15% 0%, rgba(229, 9, 20, 0.08), transparent 40%),
+                     radial-gradient(circle at 85% 20%, rgba(124, 58, 237, 0.06), transparent 40%);
+  background-attachment: fixed;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  min-height: 100vh;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding: 1rem;
+  }
+}

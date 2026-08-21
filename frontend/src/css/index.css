@@ -1,0 +1,73 @@
+.favorites {
+  padding: 2rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.favorites h2 {
+  margin-bottom: 2rem;
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  background: linear-gradient(90deg, #ffffff, #e50914 60%, #ff8a5b);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.favorites-empty {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  margin: 2rem auto;
+  max-width: 600px;
+  box-shadow: 0 0 40px rgba(229, 9, 20, 0.08);
+}
+
+.favorites-empty h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  background: linear-gradient(90deg, #e50914, #ff4d4d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 24px rgba(229, 9, 20, 0.35);
+}
+
+.favorites-empty p {
+  color: #999;
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+/* Animation for new favorites being added */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.movies-grid > * {
+  opacity: 0;
+  animation: fadeIn 0.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.movies-grid > *:nth-child(1) { animation-delay: 0.03s; }
+.movies-grid > *:nth-child(2) { animation-delay: 0.06s; }
+.movies-grid > *:nth-child(3) { animation-delay: 0.09s; }
+.movies-grid > *:nth-child(4) { animation-delay: 0.12s; }
+.movies-grid > *:nth-child(5) { animation-delay: 0.15s; }
+.movies-grid > *:nth-child(6) { animation-delay: 0.18s; }
+.movies-grid > *:nth-child(7) { animation-delay: 0.21s; }
+.movies-grid > *:nth-child(8) { animation-delay: 0.24s; }
